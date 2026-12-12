@@ -10,12 +10,14 @@ Mira Voice needs Android 8.0 or later. Voice input uses a preinstalled Android s
 
 ## Turn on “Hey Mira”
 
-On Android 12 or newer, select **Mira Voice** as your default digital assistant. In Mira, tap **Turn on** beside **Hey Mira** and allow microphone access. With the screen on and unlocked, say **“Hey Mira”** to open the assistant from another app. An offline English voice is needed to hear the greeting, and your phone’s speech provider handles the command afterward.
+On Android 12 or newer, select **Mira Voice** as your default digital assistant. In Mira, tap **Turn on** beside **Hey Mira** and allow microphone access. Then say **“Hey Mira”** from another app or with the screen off. Mira wakes the display and asks what you’d like to do. An installed offline English voice speaks the greeting.
 
-Turn off the wake phrase in Mira or through its notification if notifications are enabled. [Privacy policy](PRIVACY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+On a locked phone, Mira uses Android’s on-device speech recognition. Try asking for the time. Android asks you to unlock before continuing with calls, photos, or other app actions. If on-device recognition is unavailable, unlock and say **“Hey Mira”** again.
+
+Turn off the wake phrase in Mira or through its notification if notifications are enabled. Screen-off listening uses additional battery, and Android may suspend it after extended idle. [Android battery management](https://developer.android.com/training/monitoring-device-state/doze-standby) · [Privacy policy](PRIVACY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Install
 
 To install, download the APK from the official release, then open it on your phone. Android may ask whether you allow that browser or file manager to install an app from this source. You can revoke that permission after installation. If Android requires additional developer verification in your region, check the Android developer verification guidance. [Android developer verification](https://developer.android.com/developer-verification)
 
-Mira Voice 1.2 installs over the earlier signed Mira GitHub releases. For feedback, open an issue. Include your Android version and phone model. [Mira support](https://github.com/Abhay01221/mira-android/issues)
+Mira Voice 1.3.0 installs over earlier signed GitHub releases. For feedback, open an issue and include your Android version and phone model. [Mira support](https://github.com/Abhay01221/mira-android/issues)
