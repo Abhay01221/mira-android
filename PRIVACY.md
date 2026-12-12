@@ -1,10 +1,12 @@
-# Mira privacy policy
+# Mira Voice privacy policy
 
-Mira is a voice assistant for Android. Mira has no sign-in, advertising, analytics, backend, or saved conversation history. The app does not record audio itself and has no Internet or microphone permission. Commands and replies are held in memory while you use the app. Android cloud backup and device transfer of app data are disabled.
+Mira Voice is the Android voice assistant previously named Mira. Mira has no sign-in, advertising, analytics, backend, or saved conversation history. The app does not record audio itself and has no Internet or microphone permission. Commands and replies are held in memory while you use the app. Android cloud backup and device transfer of app data are disabled.
 
 When you tap to speak, Mira opens a system speech recognizer and receives its text result. Your recognizer may send audio to its provider. Its processing and retention depend on the recognizer and your device settings. You can use the keyboard to enter a command. Mira uses its installed text-to-speech engine only when the selected voice reports offline support.
 
-Clock handles timer requests. For a map or web search, Mira shows the query and asks you to confirm. A confirmed search passes the query to the receiving app. Web searches go to Google Search. Maps, browsers, speech engines and keyboards can process data under their own privacy policies.
+Mira asks for Android permissions when you ask it to look up a contact by name, place a call, or use the camera. Contact lookups stay on your device. Mira shows the recipient before a direct call or a messaging handoff. The Phone and messaging apps handle call and message activity. Photos are stored on your device. Android 10 and later saves them to Pictures / Mira, where gallery or backup apps may access them under your device settings. Older versions use Mira’s app storage.
+
+Clock handles timers and alarms. For a map or web search, Mira shows the query and asks you to confirm. A confirmed search passes the query to the receiving app. Web searches go to Google Search. Maps, browsers, speech engines and keyboards can process data under their own privacy policies.
 
 Mira has no account or conversation database to delete. You can clear Mira's Android app data or uninstall it. To manage anything saved by another app or provider, use that app's settings.
 
