@@ -1,8 +1,8 @@
 # Mira Voice privacy policy
 
-Mira Voice is the Android voice assistant previously named Mira. Mira has no sign-in, advertising, analytics, backend, or saved conversation history. The app does not record audio itself and has no Internet or microphone permission. Commands and replies are held in memory while you use the app. Android cloud backup and device transfer of app data are disabled.
+Mira Voice is the Android voice assistant previously named Mira. Mira has no sign-in, advertising, analytics, backend, or saved conversation history. The app has no Internet permission. Microphone permission is used by the optional on-device Hey Mira listener, which processes short audio buffers in memory and keeps no recordings. Commands and replies are held in memory while you use the app. Android cloud backup and device transfer of app data are disabled.
 
-When you tap to speak, Mira opens a system speech recognizer and receives its text result. Your recognizer may send audio to its provider. Its processing and retention depend on the recognizer and your device settings. You can use the keyboard to enter a command. Mira uses its installed text-to-speech engine only when the selected voice reports offline support.
+When you tap to speak or after a wake phrase, Mira opens a system speech recognizer and receives its text result. Your recognizer may send audio to its provider. Its processing and retention depend on the recognizer and your device settings. You can use the keyboard to enter a command. Mira uses its installed text-to-speech engine only when the selected voice reports offline support.
 
 Mira asks for Android permissions when you ask it to look up a contact by name, place a call, or use the camera. Contact lookups stay on your device. Mira shows the recipient before a direct call or a messaging handoff. The Phone and messaging apps handle call and message activity. Photos are stored on your device. Android 10 and later saves them to Pictures / Mira, where gallery or backup apps may access them under your device settings. Older versions use Mira’s app storage.
 
